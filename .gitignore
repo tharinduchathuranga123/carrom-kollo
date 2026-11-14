@@ -1,0 +1,4 @@
+# build outputs (AAB/APK are too large and not source)
+release/*.aab
+release/*.apk
+*.log
